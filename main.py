@@ -18,4 +18,4 @@ async def on_message(message):
 async def test(ctx):
     await ctx.send('Hello!')
     
-bot.run('MTM3ODEyMjg3MDk2OTk5NTI3NQ.GovhzB.e7RBBhmSsxZodxDTlb95MwlpKA1dGF2hGT8PAA')
+bot.run('')
